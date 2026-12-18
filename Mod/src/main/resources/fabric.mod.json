@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "sukastudiodnd",
+  "version": "1.0.0",
+  "name": "SukaStudioDnd",
+  "authors": [
+    "MCreator"
+  ],
+  "contact": {
+    "homepage": "https://mcreator.net",
+    "sources": ""
+  },
+  "license": "Not specified",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.mcreator.sukastudiodnd.SukastudiodndMod"
+    ],
+    "client": [
+      "net.mcreator.sukastudiodnd.SukastudiodndModClient"
+    ]
+  },
+  "accessWidener": "sukastudiodnd.accesswidener",
+  "mixins": [
+    "sukastudiodnd.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

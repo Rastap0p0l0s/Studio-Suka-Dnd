@@ -1,0 +1,46 @@
+// Applies the repositories selected by gradle/network-profile-settings.gradle.
+// The decision itself is never repeated here: this file only orders repositories for the project.
+// Official loader repositories come first so a generic mirror is never asked for a loader artifact
+// it cannot serve, and the public Maven Central source stays last as the fallback.
+//
+// This file and its workspacebase copy stay textually identical, so no GString interpolation is used.
+def profile = gradle.ext.networkProfile ?: 'official'
+def profileSource = gradle.ext.networkProfileSource ?: 'forced'
+ext.mcreatorNetworkProfile = profile
+
+if (profile == 'cn') {
+    ext.loom_libraries_base = 'https://bmclapi2.bangbang93.com/maven/'
+    ext.loom_resources_base = 'https://bmclapi2.bangbang93.com/assets/'
+    ext.loom_version_manifests = 'https://bmclapi2.bangbang93.com/mc/game/version_manifest.json'
+}
+
+repositories {
+    maven {
+        name = 'Fabric'
+        url = 'https://maven.fabricmc.net/'
+    }
+    maven {
+        name = 'MinecraftLibraries'
+        url = 'https://libraries.minecraft.net/'
+    }
+    if (profile == 'cn') {
+        maven {
+            name = 'AliyunCentral'
+            url = 'https://maven.aliyun.com/repository/central'
+        }
+        maven {
+            name = 'TencentCentral'
+            url = 'https://mirrors.cloud.tencent.com/nexus/repository/maven-public/'
+        }
+        maven {
+            name = 'HuaweiCentral'
+            url = 'https://repo.huaweicloud.com/repository/maven/'
+        }
+    } else if (profile == 'ru') {
+        maven {
+            name = 'GitVerseCentral'
+            url = 'https://mvn-mirror.gitverse.ru'
+        }
+    }
+    mavenCentral()
+}
