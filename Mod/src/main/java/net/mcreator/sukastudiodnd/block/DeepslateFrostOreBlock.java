@@ -11,7 +11,7 @@ import net.minecraft.core.BlockPos;
 
 public class DeepslateFrostOreBlock extends Block {
 	public DeepslateFrostOreBlock() {
-		super(BlockBehaviour.Properties.of().strength(1f, 10f).requiresCorrectToolForDrops().noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
+		super(BlockBehaviour.Properties.of().strength(1f, 10f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 	}
 
 	@Override

@@ -23,8 +23,5 @@ public class SukastudiodndModTabs {
 			tabData.accept(SukastudiodndModItems.VOIDLITE_CRYSTAL);
 			tabData.accept(SukastudiodndModItems.VOIDLITE_INGOT);
 		});
-		ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT).register(tabData -> {
-			tabData.accept(SukastudiodndModItems.TEST_BOOTS);
-		});
 	}
 }

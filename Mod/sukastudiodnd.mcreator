@@ -135,18 +135,6 @@
       }
     },
     {
-      "name": "Test",
-      "type": "armor",
-      "compiles": true,
-      "locked_code": false,
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/sukastudiodnd/models/item/test_boots.json",
-          "src/main/java/net/mcreator/sukastudiodnd/item/TestItem.java"
-        ]
-      }
-    },
-    {
       "name": "VoidliteCrystal",
       "type": "item",
       "compiles": true,
@@ -212,18 +200,7 @@
   ],
   "variable_elements": [],
   "sound_elements": [],
-  "tag_elements": {
-    "BLOCKS:minecraft:mineable/pickaxe": [
-      "~VoidliteOre@CUSTOM:VoidliteOre",
-      "~FrostOre@CUSTOM:FrostOre",
-      "~DivineGoldOre@CUSTOM:DivineGoldOre",
-      "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre",
-      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre"
-    ],
-    "ITEMS:minecraft:foot_armor": [
-      "~Test@CUSTOM:Test.boots"
-    ]
-  },
+  "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
     "en_us": {
@@ -234,7 +211,6 @@
       "item.sukastudiodnd.frost_ingot": "Frost Ingot",
       "block.sukastudiodnd.frost_ore": "Frost Ore",
       "item.sukastudiodnd.raw_frost_ore": "Raw Frost Ore",
-      "item.sukastudiodnd.test_boots": "Test Boots",
       "item.sukastudiodnd.voidlite_crystal": "Voidlite Crystal",
       "item.sukastudiodnd.voidlite_ingot": "Voidlite Ingot",
       "block.sukastudiodnd.voidlite_ore": "Voidlite Ore"
@@ -293,7 +269,7 @@
   "workspaceSettings": {
     "modid": "sukastudiodnd",
     "modName": "SukaStudioDnd",
-    "version": "1.0.0",
+    "version": "0.0.1.1",
     "author": "MCreator",
     "websiteURL": "https://mcreator.net",
     "license": "Not specified",
@@ -303,6 +279,7 @@
     "dependants": [],
     "mcreatorDependencies": [],
     "currentGenerator": "fabric-1.21.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
     "modElementsPackage": "net.mcreator.sukastudiodnd"
   },
   "mcreatorVersion": 202600349611
