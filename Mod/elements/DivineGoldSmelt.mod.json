@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smelting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:RawDivineGoldOre"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 1.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smeltingInputStack": "CUSTOM:RawDivineGoldOre",
+    "smeltingReturnStack": "CUSTOM:DivineGoldIngot",
+    "name": "divine_gold_smelt",
+    "namespace": "mod"
+  }
+}

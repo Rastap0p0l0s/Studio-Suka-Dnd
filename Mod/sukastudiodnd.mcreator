@@ -296,6 +296,19 @@
           "src/main/java/net/mcreator/sukastudiodnd/item/EssenceOfFireItem.java"
         ]
       }
+    },
+    {
+      "name": "DivineGoldSmelt",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "divine_gold_smelt",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/sukastudiodnd/advancement/recipes/divine_gold_smelt.json",
+          "src/main/resources/data/sukastudiodnd/recipe/divine_gold_smelt.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
