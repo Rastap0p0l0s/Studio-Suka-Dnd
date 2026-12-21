@@ -8,11 +8,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.Registry;
 
-import net.mcreator.sukastudiodnd.block.VoidliteOreBlock;
-import net.mcreator.sukastudiodnd.block.FrostOreBlock;
-import net.mcreator.sukastudiodnd.block.DivineGoldOreBlock;
-import net.mcreator.sukastudiodnd.block.DeepslateFrostOreBlock;
-import net.mcreator.sukastudiodnd.block.DeeplsateDraconiumOreBlock;
+import net.mcreator.sukastudiodnd.block.*;
 import net.mcreator.sukastudiodnd.SukastudiodndMod;
 
 import java.util.function.Supplier;
@@ -23,6 +19,8 @@ public class SukastudiodndModBlocks {
 	public static final Block DIVINE_GOLD_ORE = register("divine_gold_ore", DivineGoldOreBlock::new);
 	public static final Block FROST_ORE = register("frost_ore", FrostOreBlock::new);
 	public static final Block VOIDLITE_ORE = register("voidlite_ore", VoidliteOreBlock::new);
+	public static final Block DEEPSLATE_DIVINE_GOLD_ORE = register("deepslate_divine_gold_ore", DeepslateDivineGoldOreBlock::new);
+	public static final Block FLAMESTEEL_ORE = register("flamesteel_ore", FlamesteelOreBlock::new);
 
 	/**
 	* Forces the initialization of this class, which performs the actual block registration, and applies

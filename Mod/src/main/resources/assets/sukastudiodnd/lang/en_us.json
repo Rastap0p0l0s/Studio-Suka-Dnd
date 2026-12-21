@@ -9,5 +9,11 @@
   "item.sukastudiodnd.voidlite_crystal": "Voidlite Crystal",
   "item.sukastudiodnd.voidlite_ingot": "Voidlite Ingot",
   "block.sukastudiodnd.voidlite_ore": "Voidlite Ore",
-  "item_group.sukastudiodnd.onglet_mod": "SSDnD"
+  "item_group.sukastudiodnd.onglet_mod": "SSDnD",
+  "block.sukastudiodnd.deepslate_divine_gold_ore": "Deepslate Divine Gold Ore",
+  "block.sukastudiodnd.flamesteel_ore": "Flamesteel Ore",
+  "item.sukastudiodnd.divine_gold_ingot": "Divine Gold Ingot",
+  "item.sukastudiodnd.raw_divine_gold_ore": "Raw Divine Gold Ore",
+  "item.sukastudiodnd.fire_dust": "Fire Dust",
+  "item.sukastudiodnd.essence_of_fire": "Essence Of Fire"
 }

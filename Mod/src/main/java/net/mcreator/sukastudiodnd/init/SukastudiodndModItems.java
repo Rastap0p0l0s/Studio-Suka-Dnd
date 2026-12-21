@@ -10,11 +10,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.Registry;
 
-import net.mcreator.sukastudiodnd.item.VoidliteIngotItem;
-import net.mcreator.sukastudiodnd.item.VoidliteCrystalItem;
-import net.mcreator.sukastudiodnd.item.RawFrostOreItem;
-import net.mcreator.sukastudiodnd.item.FrostIngotItem;
-import net.mcreator.sukastudiodnd.item.FrostEssenceItem;
+import net.mcreator.sukastudiodnd.item.*;
 import net.mcreator.sukastudiodnd.SukastudiodndMod;
 
 import java.util.function.Supplier;
@@ -30,6 +26,12 @@ public class SukastudiodndModItems {
 	public static final Item VOIDLITE_CRYSTAL = register("voidlite_crystal", VoidliteCrystalItem::new);
 	public static final Item VOIDLITE_INGOT = register("voidlite_ingot", VoidliteIngotItem::new);
 	public static final Item VOIDLITE_ORE = block(SukastudiodndModBlocks.VOIDLITE_ORE);
+	public static final Item DEEPSLATE_DIVINE_GOLD_ORE = block(SukastudiodndModBlocks.DEEPSLATE_DIVINE_GOLD_ORE);
+	public static final Item FLAMESTEEL_ORE = block(SukastudiodndModBlocks.FLAMESTEEL_ORE);
+	public static final Item DIVINE_GOLD_INGOT = register("divine_gold_ingot", DivineGoldIngotItem::new);
+	public static final Item RAW_DIVINE_GOLD_ORE = register("raw_divine_gold_ore", RawDivineGoldOreItem::new);
+	public static final Item FIRE_DUST = register("fire_dust", FireDustItem::new);
+	public static final Item ESSENCE_OF_FIRE = register("essence_of_fire", EssenceOfFireItem::new);
 
 	/**
 	* Forces the initialization of this class, which performs the actual item registration.

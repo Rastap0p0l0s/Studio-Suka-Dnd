@@ -208,17 +208,113 @@
       "metadata": {
         "files": []
       }
+    },
+    {
+      "name": "DeepslateDivineGoldOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deepslate_divine_gold_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/sukastudiodnd/models/block/deepslate_divine_gold_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/deepslate_divine_gold_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/deepslate_divine_gold_ore.json",
+          "src/main/resources/data/sukastudiodnd/loot_table/blocks/deepslate_divine_gold_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/item/deepslate_divine_gold_ore.json",
+          "src/main/resources/assets/sukastudiodnd/blockstates/deepslate_divine_gold_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/block/DeepslateDivineGoldOreBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "FlamesteelOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flamesteel_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/flamesteel_ore.json",
+          "src/main/resources/data/sukastudiodnd/loot_table/blocks/flamesteel_ore.json",
+          "src/main/resources/assets/sukastudiodnd/blockstates/flamesteel_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/block/flamesteel_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/flamesteel_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/block/FlamesteelOreBlock.java",
+          "src/main/resources/assets/sukastudiodnd/models/item/flamesteel_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "DivineGoldIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "divine_gold_ingot",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/sukastudiodnd/item/DivineGoldIngotItem.java",
+          "src/main/resources/assets/sukastudiodnd/models/item/divine_gold_ingot.json"
+        ]
+      }
+    },
+    {
+      "name": "RawDivineGoldOre",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_divine_gold_ore",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/sukastudiodnd/item/RawDivineGoldOreItem.java",
+          "src/main/resources/assets/sukastudiodnd/models/item/raw_divine_gold_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "FireDust",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fire_dust",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/sukastudiodnd/models/item/fire_dust.json",
+          "src/main/java/net/mcreator/sukastudiodnd/item/FireDustItem.java"
+        ]
+      }
+    },
+    {
+      "name": "EssenceOfFire",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "essence_of_fire",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/sukastudiodnd/models/item/essence_of_fire.json",
+          "src/main/java/net/mcreator/sukastudiodnd/item/EssenceOfFireItem.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~FlamesteelOre@CUSTOM:FlamesteelOre",
+      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre",
+      "~DeepslateDivineGoldOre@CUSTOM:DeepslateDivineGoldOre",
       "~VoidliteOre@CUSTOM:VoidliteOre",
       "~FrostOre@CUSTOM:FrostOre",
       "~DivineGoldOre@CUSTOM:DivineGoldOre",
-      "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre",
-      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre"
+      "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre"
+    ],
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~DeepslateDivineGoldOre@CUSTOM:DeepslateDivineGoldOre"
+    ],
+    "BLOCKS:minecraft:needs_diamond_tool": [
+      "~FlamesteelOre@CUSTOM:FlamesteelOre"
     ]
   },
   "tab_element_order": {},
@@ -234,7 +330,13 @@
       "item.sukastudiodnd.voidlite_crystal": "Voidlite Crystal",
       "item.sukastudiodnd.voidlite_ingot": "Voidlite Ingot",
       "block.sukastudiodnd.voidlite_ore": "Voidlite Ore",
-      "item_group.sukastudiodnd.onglet_mod": "SSDnD"
+      "item_group.sukastudiodnd.onglet_mod": "SSDnD",
+      "block.sukastudiodnd.deepslate_divine_gold_ore": "Deepslate Divine Gold Ore",
+      "block.sukastudiodnd.flamesteel_ore": "Flamesteel Ore",
+      "item.sukastudiodnd.divine_gold_ingot": "Divine Gold Ingot",
+      "item.sukastudiodnd.raw_divine_gold_ore": "Raw Divine Gold Ore",
+      "item.sukastudiodnd.fire_dust": "Fire Dust",
+      "item.sukastudiodnd.essence_of_fire": "Essence Of Fire"
     }
   },
   "metadata": {

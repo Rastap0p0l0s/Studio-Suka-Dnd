@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "sukastudiodnd:item/divine_gold_ingot"
+  }
+}

@@ -34,6 +34,12 @@ public class SukastudiodndModTabs {
 					tabData.accept(SukastudiodndModItems.VOIDLITE_CRYSTAL);
 					tabData.accept(SukastudiodndModItems.VOIDLITE_INGOT);
 					tabData.accept(SukastudiodndModBlocks.VOIDLITE_ORE.asItem());
+					tabData.accept(SukastudiodndModBlocks.DEEPSLATE_DIVINE_GOLD_ORE.asItem());
+					tabData.accept(SukastudiodndModBlocks.FLAMESTEEL_ORE.asItem());
+					tabData.accept(SukastudiodndModItems.DIVINE_GOLD_INGOT);
+					tabData.accept(SukastudiodndModItems.RAW_DIVINE_GOLD_ORE);
+					tabData.accept(SukastudiodndModItems.FIRE_DUST);
+					tabData.accept(SukastudiodndModItems.ESSENCE_OF_FIRE);
 				}).build());
 		ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.NATURAL_BLOCKS).register(tabData -> {
 			tabData.accept(SukastudiodndModBlocks.DEEPLSATE_DRACONIUM_ORE.asItem());
@@ -41,6 +47,8 @@ public class SukastudiodndModTabs {
 			tabData.accept(SukastudiodndModBlocks.DIVINE_GOLD_ORE.asItem());
 			tabData.accept(SukastudiodndModBlocks.FROST_ORE.asItem());
 			tabData.accept(SukastudiodndModBlocks.VOIDLITE_ORE.asItem());
+			tabData.accept(SukastudiodndModBlocks.DEEPSLATE_DIVINE_GOLD_ORE.asItem());
+			tabData.accept(SukastudiodndModBlocks.FLAMESTEEL_ORE.asItem());
 		});
 		ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS).register(tabData -> {
 			tabData.accept(SukastudiodndModItems.FROST_ESSENCE);
@@ -48,6 +56,10 @@ public class SukastudiodndModTabs {
 			tabData.accept(SukastudiodndModItems.RAW_FROST_ORE);
 			tabData.accept(SukastudiodndModItems.VOIDLITE_CRYSTAL);
 			tabData.accept(SukastudiodndModItems.VOIDLITE_INGOT);
+			tabData.accept(SukastudiodndModItems.DIVINE_GOLD_INGOT);
+			tabData.accept(SukastudiodndModItems.RAW_DIVINE_GOLD_ORE);
+			tabData.accept(SukastudiodndModItems.FIRE_DUST);
+			tabData.accept(SukastudiodndModItems.ESSENCE_OF_FIRE);
 		});
 	}
 }
