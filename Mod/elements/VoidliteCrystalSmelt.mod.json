@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smelting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:VoidliteCrystal"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 1.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smeltingInputStack": "CUSTOM:VoidliteCrystal",
+    "smeltingReturnStack": "CUSTOM:VoidliteIngot",
+    "name": "voidlite_crystal_smelt",
+    "namespace": "mod"
+  }
+}
