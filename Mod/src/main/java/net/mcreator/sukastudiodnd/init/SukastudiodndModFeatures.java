@@ -26,6 +26,7 @@ public class SukastudiodndModFeatures {
 				return true;
 			return false;
 		}, GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "divine_gold_ore")));
+		BiomeModifications.addFeature(BiomeSelectors.all(), GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "frost_ore")));
 		BiomeModifications.addFeature(context -> {
 			if (context.hasTag(TagKey.create(Registries.BIOME, ResourceLocation.parse("minecraft:is_end"))))
 				return true;

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "sukastudiodnd:deeplsate_draconium_ore",
+    "sukastudiodnd:frost_ore",
+    "sukastudiodnd:deepslate_frost_ore",
+    "sukastudiodnd:divine_gold_ore",
+    "sukastudiodnd:voidlite_ore"
+  ]
+}

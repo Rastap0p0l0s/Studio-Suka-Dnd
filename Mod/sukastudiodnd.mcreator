@@ -25,11 +25,11 @@
       "metadata": {
         "files": [
           "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/deepslate_frost_ore.json",
-          "src/main/resources/assets/sukastudiodnd/models/block/deepslate_frost_ore.json",
           "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/deepslate_frost_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/block/DeepslateFrostOreBlock.java",
           "src/main/resources/assets/sukastudiodnd/blockstates/deepslate_frost_ore.json",
           "src/main/resources/assets/sukastudiodnd/models/item/deepslate_frost_ore.json",
-          "src/main/java/net/mcreator/sukastudiodnd/block/DeepslateFrostOreBlock.java"
+          "src/main/resources/assets/sukastudiodnd/models/block/deepslate_frost_ore.json"
         ]
       }
     },
@@ -51,13 +51,13 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/resources/data/sukastudiodnd/loot_table/blocks/divine_gold_ore.json",
-          "src/main/resources/assets/sukastudiodnd/blockstates/divine_gold_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/divine_gold_ore.json",
           "src/main/resources/assets/sukastudiodnd/models/block/divine_gold_ore.json",
-          "src/main/java/net/mcreator/sukastudiodnd/block/DivineGoldOreBlock.java",
+          "src/main/resources/data/sukastudiodnd/loot_table/blocks/divine_gold_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/divine_gold_ore.json",
+          "src/main/resources/assets/sukastudiodnd/blockstates/divine_gold_ore.json",
           "src/main/resources/assets/sukastudiodnd/models/item/divine_gold_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/divine_gold_ore.json"
+          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/divine_gold_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/block/DivineGoldOreBlock.java"
         ]
       }
     },
@@ -92,10 +92,12 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/resources/assets/sukastudiodnd/blockstates/frost_ore.json",
-          "src/main/resources/assets/sukastudiodnd/models/item/frost_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/block/frost_ore.json",
           "src/main/java/net/mcreator/sukastudiodnd/block/FrostOreBlock.java",
-          "src/main/resources/assets/sukastudiodnd/models/block/frost_ore.json"
+          "src/main/resources/assets/sukastudiodnd/blockstates/frost_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/frost_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/item/frost_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/frost_ore.json"
         ]
       }
     },
@@ -117,8 +119,8 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/resources/data/sukastudiodnd/recipe/frost_ore_smelt.json",
-          "src/main/resources/data/sukastudiodnd/advancement/recipes/frost_ore_smelt.json"
+          "src/main/resources/data/sukastudiodnd/advancement/recipes/frost_ore_smelt.json",
+          "src/main/resources/data/sukastudiodnd/recipe/frost_ore_smelt.json"
         ]
       }
     },
@@ -129,8 +131,8 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/sukastudiodnd/item/RawFrostOreItem.java",
-          "src/main/resources/assets/sukastudiodnd/models/item/raw_frost_ore.json"
+          "src/main/resources/assets/sukastudiodnd/models/item/raw_frost_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/item/RawFrostOreItem.java"
         ]
       }
     },
@@ -141,8 +143,8 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/resources/assets/sukastudiodnd/models/item/voidlite_crystal.json",
-          "src/main/java/net/mcreator/sukastudiodnd/item/VoidliteCrystalItem.java"
+          "src/main/java/net/mcreator/sukastudiodnd/item/VoidliteCrystalItem.java",
+          "src/main/resources/assets/sukastudiodnd/models/item/voidlite_crystal.json"
         ]
       }
     },
@@ -165,8 +167,8 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/sukastudiodnd/item/VoidliteIngotItem.java",
-          "src/main/resources/assets/sukastudiodnd/models/item/voidlite_ingot.json"
+          "src/main/resources/assets/sukastudiodnd/models/item/voidlite_ingot.json",
+          "src/main/java/net/mcreator/sukastudiodnd/item/VoidliteIngotItem.java"
         ]
       }
     },
@@ -177,12 +179,12 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/sukastudiodnd/block/VoidliteOreBlock.java",
-          "src/main/resources/assets/sukastudiodnd/models/item/voidlite_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/block/voidlite_ore.json",
           "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/voidlite_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/voidlite_ore.json",
           "src/main/resources/assets/sukastudiodnd/blockstates/voidlite_ore.json",
-          "src/main/resources/assets/sukastudiodnd/models/block/voidlite_ore.json"
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/voidlite_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/item/voidlite_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/block/VoidliteOreBlock.java"
         ]
       }
     },
@@ -200,7 +202,15 @@
   ],
   "variable_elements": [],
   "sound_elements": [],
-  "tag_elements": {},
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~FrostOre@CUSTOM:FrostOre",
+      "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre",
+      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre",
+      "~VoidliteOre@CUSTOM:VoidliteOre",
+      "~DivineGoldOre@CUSTOM:DivineGoldOre"
+    ]
+  },
   "tab_element_order": {},
   "language_map": {
     "en_us": {
