@@ -9,8 +9,8 @@
     "customProperties": {},
     "states": [],
     "animations": [],
-    "name": "Essence Of Fire",
-    "rarity": "COMMON",
+    "name": "Fire Essence",
+    "rarity": "EPIC",
     "creativeTabs": [
       "MATERIALS",
       "CUSTOM:OngletMod"
@@ -22,7 +22,7 @@
     "damageCount": 0,
     "recipeRemainder": "",
     "destroyAnyBlock": false,
-    "immuneToFire": false,
+    "immuneToFire": true,
     "isPiglinCurrency": false,
     "repairItems": [],
     "stayInGridWhenCrafting": false,

@@ -21,6 +21,9 @@ public class SukastudiodndModBlocks {
 	public static final Block VOIDLITE_ORE = register("voidlite_ore", VoidliteOreBlock::new);
 	public static final Block DEEPSLATE_DIVINE_GOLD_ORE = register("deepslate_divine_gold_ore", DeepslateDivineGoldOreBlock::new);
 	public static final Block FLAMESTEEL_ORE = register("flamesteel_ore", FlamesteelOreBlock::new);
+	public static final Block DEEPSLATE_GHOST_IRON_ORE = register("deepslate_ghost_iron_ore", DeepslateGhostIronOreBlock::new);
+	public static final Block GHOST_IRON_ORE = register("ghost_iron_ore", GhostIronOreBlock::new);
+	public static final Block FROST_ORE_BLOCK = register("frost_ore_block", FrostOreBlockBlock::new);
 
 	/**
 	* Forces the initialization of this class, which performs the actual block registration, and applies

@@ -131,7 +131,7 @@
     "blocksToReplace": [
       "TAG:stone_ore_replaceables"
     ],
-    "generationShape": "UNIFORM",
+    "generationShape": "TRIANGLE",
     "frequencyPerChunks": 10,
     "frequencyOnChunk": 16,
     "minGenerateHeight": 0,

@@ -1,8 +1,11 @@
 {
   "replace": false,
   "values": [
+    "sukastudiodnd:deepslate_ghost_iron_ore",
     "sukastudiodnd:flamesteel_ore",
+    "sukastudiodnd:frost_ore_block",
     "sukastudiodnd:deeplsate_draconium_ore",
+    "sukastudiodnd:ghost_iron_ore",
     "sukastudiodnd:frost_ore",
     "sukastudiodnd:divine_gold_ore",
     "sukastudiodnd:deepslate_frost_ore",

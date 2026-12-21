@@ -127,7 +127,7 @@
     "generateFeature": true,
     "restrictionBiomes": [],
     "blocksToReplace": [
-      "TAG:stone_ore_replaceables"
+      "TAG:minecraft:deepslate_ore_replaceables"
     ],
     "generationShape": "TRIANGLE",
     "frequencyPerChunks": 10,

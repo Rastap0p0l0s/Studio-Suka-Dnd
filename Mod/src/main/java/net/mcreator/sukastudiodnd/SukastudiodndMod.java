@@ -7,6 +7,7 @@ import net.minecraft.server.TickTask;
 
 import net.mcreator.sukastudiodnd.init.SukastudiodndModTabs;
 import net.mcreator.sukastudiodnd.init.SukastudiodndModItems;
+import net.mcreator.sukastudiodnd.init.SukastudiodndModItemExtensions;
 import net.mcreator.sukastudiodnd.init.SukastudiodndModFeatures;
 import net.mcreator.sukastudiodnd.init.SukastudiodndModBlocks;
 
@@ -31,7 +32,9 @@ public class SukastudiodndMod implements ModInitializer {
 		SukastudiodndModItems.load();
 		SukastudiodndModTabs.load();
 		SukastudiodndModFeatures.load();
+		SukastudiodndModItemExtensions.load();
 		tick();
+		new net.mcreator.sukastudiodnd.procedures.FlamesteelOreEntityWalksOnTheBlockProcedure();
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

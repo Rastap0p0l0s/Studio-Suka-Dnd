@@ -12,7 +12,7 @@
     "customModelName": "Single texture",
     "rotationMode": 0,
     "enablePitch": false,
-    "emissiveRendering": false,
+    "emissiveRendering": true,
     "displayFluidOverlay": false,
     "multipartModel": false,
     "states": [],
@@ -50,7 +50,7 @@
     "hasBlockItem": true,
     "maxStackSize": 64,
     "rarity": "COMMON",
-    "immuneToFire": false,
+    "immuneToFire": true,
     "creativeTabs": [
       "DECORATIONS",
       "CUSTOM:OngletMod"
@@ -90,7 +90,7 @@
     "jumpFactor": 1.0,
     "reactionToPushing": "NORMAL",
     "isNotColidable": false,
-    "soundOnStep": "NETHERITE",
+    "soundOnStep": "ANCIENT_DEBRIS",
     "isCustomSoundType": false,
     "breakSound": "",
     "fallSound": "",
@@ -98,7 +98,7 @@
     "placeSound": "",
     "stepSound": "",
     "luminance": {
-      "fixedValue": 0.0
+      "fixedValue": 3.0
     },
     "unbreakable": false,
     "vanillaToolTier": "DIAMOND",
@@ -124,15 +124,18 @@
     "isFluidTank": false,
     "fluidCapacity": 8000,
     "fluidRestrictions": [],
+    "onEntityWalksOn": "FlamesteelOreEntityWalksOnTheBlock",
     "generateFeature": true,
-    "restrictionBiomes": [],
-    "blocksToReplace": [
-      "TAG:stone_ore_replaceables"
+    "restrictionBiomes": [
+      "#minecraft:is_nether"
     ],
-    "generationShape": "UNIFORM",
+    "blocksToReplace": [
+      "Blocks.MAGMA"
+    ],
+    "generationShape": "TRIANGLE",
     "frequencyPerChunks": 10,
     "frequencyOnChunk": 16,
-    "minGenerateHeight": -64,
-    "maxGenerateHeight": 0
+    "minGenerateHeight": 20,
+    "maxGenerateHeight": 40
   }
 }

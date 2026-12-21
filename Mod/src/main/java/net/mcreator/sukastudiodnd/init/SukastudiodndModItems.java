@@ -27,11 +27,17 @@ public class SukastudiodndModItems {
 	public static final Item VOIDLITE_INGOT = register("voidlite_ingot", VoidliteIngotItem::new);
 	public static final Item VOIDLITE_ORE = block(SukastudiodndModBlocks.VOIDLITE_ORE);
 	public static final Item DEEPSLATE_DIVINE_GOLD_ORE = block(SukastudiodndModBlocks.DEEPSLATE_DIVINE_GOLD_ORE);
-	public static final Item FLAMESTEEL_ORE = block(SukastudiodndModBlocks.FLAMESTEEL_ORE);
+	public static final Item FLAMESTEEL_ORE = block(SukastudiodndModBlocks.FLAMESTEEL_ORE, new Item.Properties().fireResistant());
 	public static final Item DIVINE_GOLD_INGOT = register("divine_gold_ingot", DivineGoldIngotItem::new);
 	public static final Item RAW_DIVINE_GOLD_ORE = register("raw_divine_gold_ore", RawDivineGoldOreItem::new);
 	public static final Item FIRE_DUST = register("fire_dust", FireDustItem::new);
 	public static final Item ESSENCE_OF_FIRE = register("essence_of_fire", EssenceOfFireItem::new);
+	public static final Item DEEPSLATE_GHOST_IRON_ORE = block(SukastudiodndModBlocks.DEEPSLATE_GHOST_IRON_ORE);
+	public static final Item GHOST_IRON_ORE = block(SukastudiodndModBlocks.GHOST_IRON_ORE);
+	public static final Item FROST_ORE_BLOCK = block(SukastudiodndModBlocks.FROST_ORE_BLOCK);
+	public static final Item VOID_ESSENCE = register("void_essence", VoidEssenceItem::new);
+	public static final Item DRACONIUM = register("draconium", DraconiumItem::new);
+	public static final Item RAW_DRACONIUM = register("raw_draconium", RawDraconiumItem::new);
 
 	/**
 	* Forces the initialization of this class, which performs the actual item registration.

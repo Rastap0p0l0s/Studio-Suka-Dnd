@@ -134,7 +134,7 @@
       "Blocks.CAVE_AIR",
       "Blocks.END_STONE"
     ],
-    "generationShape": "UNIFORM",
+    "generationShape": "TRIANGLE",
     "frequencyPerChunks": 16,
     "frequencyOnChunk": 16,
     "minGenerateHeight": -64,

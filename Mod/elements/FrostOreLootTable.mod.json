@@ -16,7 +16,7 @@
             "item": "CUSTOM:RawFrostOre",
             "weight": 1,
             "minCount": 1,
-            "maxCount": 3,
+            "maxCount": 1,
             "minEnchantmentLevel": 0,
             "maxEnchantmentLevel": 0,
             "affectedByFortune": true,

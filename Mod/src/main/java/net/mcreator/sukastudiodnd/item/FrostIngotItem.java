@@ -5,6 +5,6 @@ import net.minecraft.world.item.Item;
 
 public class FrostIngotItem extends Item {
 	public FrostIngotItem() {
-		super(new Item.Properties().rarity(Rarity.EPIC));
+		super(new Item.Properties().rarity(Rarity.RARE));
 	}
 }
