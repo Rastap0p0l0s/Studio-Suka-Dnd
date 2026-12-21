@@ -1,1 +1,12 @@
-{}
+{
+  "block.sukastudiodnd.deeplsate_draconium_ore": "Deepslate Draconium Ore",
+  "block.sukastudiodnd.deepslate_frost_ore": "Deepslate Frost Ore",
+  "block.sukastudiodnd.divine_gold_ore": "Divine Gold Ore",
+  "item.sukastudiodnd.frost_essence": "Frost Essence",
+  "item.sukastudiodnd.frost_ingot": "Frost Ingot",
+  "block.sukastudiodnd.frost_ore": "Frost Ore",
+  "item.sukastudiodnd.raw_frost_ore": "Raw Frost Ore",
+  "item.sukastudiodnd.voidlite_crystal": "Voidlite Crystal",
+  "item.sukastudiodnd.voidlite_ingot": "Voidlite Ingot",
+  "block.sukastudiodnd.voidlite_ore": "Voidlite Ore"
+}
