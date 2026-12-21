@@ -198,17 +198,27 @@
           "src/main/resources/data/sukastudiodnd/loot_table/blocks/voidlite_ore.json"
         ]
       }
+    },
+    {
+      "name": "OngletMod",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "onglet_mod",
+      "metadata": {
+        "files": []
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
     "BLOCKS:minecraft:mineable/pickaxe": [
-      "~FrostOre@CUSTOM:FrostOre",
-      "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre",
-      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre",
       "~VoidliteOre@CUSTOM:VoidliteOre",
-      "~DivineGoldOre@CUSTOM:DivineGoldOre"
+      "~FrostOre@CUSTOM:FrostOre",
+      "~DivineGoldOre@CUSTOM:DivineGoldOre",
+      "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre",
+      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre"
     ]
   },
   "tab_element_order": {},
@@ -223,7 +233,8 @@
       "item.sukastudiodnd.raw_frost_ore": "Raw Frost Ore",
       "item.sukastudiodnd.voidlite_crystal": "Voidlite Crystal",
       "item.sukastudiodnd.voidlite_ingot": "Voidlite Ingot",
-      "block.sukastudiodnd.voidlite_ore": "Voidlite Ore"
+      "block.sukastudiodnd.voidlite_ore": "Voidlite Ore",
+      "item_group.sukastudiodnd.onglet_mod": "SSDnD"
     }
   },
   "metadata": {
