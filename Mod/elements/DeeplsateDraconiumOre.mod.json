@@ -52,7 +52,8 @@
     "rarity": "COMMON",
     "immuneToFire": false,
     "creativeTabs": [
-      "DECORATIONS"
+      "DECORATIONS",
+      "CUSTOM:OngletMod"
     ],
     "destroyTool": "pickaxe",
     "customDrop": "",

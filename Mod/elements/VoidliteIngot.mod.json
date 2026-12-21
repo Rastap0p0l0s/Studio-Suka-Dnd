@@ -12,7 +12,8 @@
     "name": "Voidlite Ingot",
     "rarity": "RARE",
     "creativeTabs": [
-      "MATERIALS"
+      "MATERIALS",
+      "CUSTOM:OngletMod"
     ],
     "stackSize": 64,
     "enchantability": 0,

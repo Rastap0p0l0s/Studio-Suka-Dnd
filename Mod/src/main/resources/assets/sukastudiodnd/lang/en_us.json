@@ -8,5 +8,6 @@
   "item.sukastudiodnd.raw_frost_ore": "Raw Frost Ore",
   "item.sukastudiodnd.voidlite_crystal": "Voidlite Crystal",
   "item.sukastudiodnd.voidlite_ingot": "Voidlite Ingot",
-  "block.sukastudiodnd.voidlite_ore": "Voidlite Ore"
+  "block.sukastudiodnd.voidlite_ore": "Voidlite Ore",
+  "item_group.sukastudiodnd.onglet_mod": "SSDnD"
 }
