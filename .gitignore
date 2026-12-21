@@ -1,4 +1,6 @@
-Mod\.gradle
-Mod\.eclipse
-Mod\.mcreator
-Mod\gradle
+/Mod/.gradle
+/Mod/.mcreator
+/Mod/gradle
+/Mod/build
+/Mod/run
+Mod/settings.gradle
