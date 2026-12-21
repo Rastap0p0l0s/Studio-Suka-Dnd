@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "sukastudiodnd:flamesteel_ore"
+    "sukastudiodnd:flamesteel_ore",
+    "sukastudiodnd:deeplsate_draconium_ore",
+    "sukastudiodnd:voidlite_ore"
   ]
 }

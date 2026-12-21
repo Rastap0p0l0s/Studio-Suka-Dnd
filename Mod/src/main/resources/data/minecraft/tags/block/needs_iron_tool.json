@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
+    "sukastudiodnd:frost_ore",
+    "sukastudiodnd:divine_gold_ore",
+    "sukastudiodnd:deepslate_frost_ore",
     "sukastudiodnd:deepslate_divine_gold_ore"
   ]
 }

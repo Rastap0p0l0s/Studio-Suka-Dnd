@@ -1,23 +1,10 @@
 package net.mcreator.sukastudiodnd.block;
 
-import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.BlockGetter;
-import net.minecraft.core.BlockPos;
 
 public class FrostOreBlock extends Block {
 	public FrostOreBlock() {
-		super(BlockBehaviour.Properties.of().strength(3f));
-	}
-
-	@Override
-	public boolean propagatesSkylightDown(BlockState state, BlockGetter reader, BlockPos pos) {
-		return true;
-	}
-
-	@Override
-	public int getLightBlock(BlockState state, BlockGetter worldIn, BlockPos pos) {
-		return 0;
+		super(BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops());
 	}
 }

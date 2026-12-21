@@ -302,19 +302,24 @@
   "sound_elements": [],
   "tag_elements": {
     "BLOCKS:minecraft:mineable/pickaxe": [
-      "~FlamesteelOre@CUSTOM:FlamesteelOre",
-      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre",
-      "~DeepslateDivineGoldOre@CUSTOM:DeepslateDivineGoldOre",
       "~VoidliteOre@CUSTOM:VoidliteOre",
       "~FrostOre@CUSTOM:FrostOre",
       "~DivineGoldOre@CUSTOM:DivineGoldOre",
-      "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre"
-    ],
-    "BLOCKS:minecraft:needs_iron_tool": [
+      "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre",
+      "~FlamesteelOre@CUSTOM:FlamesteelOre",
+      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre",
       "~DeepslateDivineGoldOre@CUSTOM:DeepslateDivineGoldOre"
     ],
     "BLOCKS:minecraft:needs_diamond_tool": [
-      "~FlamesteelOre@CUSTOM:FlamesteelOre"
+      "~VoidliteOre@CUSTOM:VoidliteOre",
+      "~FlamesteelOre@CUSTOM:FlamesteelOre",
+      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre"
+    ],
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~FrostOre@CUSTOM:FrostOre",
+      "~DivineGoldOre@CUSTOM:DivineGoldOre",
+      "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre",
+      "~DeepslateDivineGoldOre@CUSTOM:DeepslateDivineGoldOre"
     ]
   },
   "tab_element_order": {},

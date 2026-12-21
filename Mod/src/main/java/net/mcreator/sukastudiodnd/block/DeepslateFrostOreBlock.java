@@ -5,6 +5,6 @@ import net.minecraft.world.level.block.Block;
 
 public class DeepslateFrostOreBlock extends Block {
 	public DeepslateFrostOreBlock() {
-		super(BlockBehaviour.Properties.of().strength(4.5f, 3f));
+		super(BlockBehaviour.Properties.of().strength(4.5f, 3f).requiresCorrectToolForDrops());
 	}
 }
