@@ -5,7 +5,11 @@ import org.apache.logging.log4j.LogManager;
 
 import net.minecraft.server.TickTask;
 
+import net.mcreator.sukastudiodnd.item.TestItem;
+import net.mcreator.sukastudiodnd.init.SukastudiodndModTabs;
+import net.mcreator.sukastudiodnd.init.SukastudiodndModItems;
 import net.mcreator.sukastudiodnd.init.SukastudiodndModFeatures;
+import net.mcreator.sukastudiodnd.init.SukastudiodndModBlocks;
 
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.api.ModInitializer;
@@ -24,6 +28,10 @@ public class SukastudiodndMod implements ModInitializer {
 		// Start of user code block mod constructor
 		// End of user code block mod constructor
 		LOGGER.info("Initializing SukastudiodndMod");
+		SukastudiodndModBlocks.load();
+		TestItem.load();
+		SukastudiodndModItems.load();
+		SukastudiodndModTabs.load();
 		SukastudiodndModFeatures.load();
 		tick();
 		// Start of user code block mod init

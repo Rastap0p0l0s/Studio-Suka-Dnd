@@ -16,17 +16,17 @@ import net.mcreator.sukastudiodnd.SukastudiodndMod;
 import java.util.function.Supplier;
 
 public class SukastudiodndModItems {
-	public static final Item FROST_INGOT = register("frost_ingot", FrostIngotItem::new);
-	public static final Item RAW_FROST_ORE = register("raw_frost_ore", RawFrostOreItem::new);
-	public static final Item VOIDLITE_CRYSTAL = register("voidlite_crystal", VoidliteCrystalItem::new);
-	public static final Item VOIDLITE_INGOT = register("voidlite_ingot", VoidliteIngotItem::new);
-	public static final Item FROST_ESSENCE = register("frost_essence", FrostEssenceItem::new);
 	public static final Item DEEPLSATE_DRACONIUM_ORE = block(SukastudiodndModBlocks.DEEPLSATE_DRACONIUM_ORE);
 	public static final Item DEEPSLATE_FROST_ORE = block(SukastudiodndModBlocks.DEEPSLATE_FROST_ORE);
 	public static final Item DIVINE_GOLD_ORE = block(SukastudiodndModBlocks.DIVINE_GOLD_ORE);
+	public static final Item FROST_ESSENCE = register("frost_essence", FrostEssenceItem::new);
+	public static final Item FROST_INGOT = register("frost_ingot", FrostIngotItem::new);
 	public static final Item FROST_ORE = block(SukastudiodndModBlocks.FROST_ORE);
-	public static final Item VOIDLITE_ORE = block(SukastudiodndModBlocks.VOIDLITE_ORE);
+	public static final Item RAW_FROST_ORE = register("raw_frost_ore", RawFrostOreItem::new);
 	public static final Item TEST_BOOTS = register("test_boots", TestItem.Boots::new);
+	public static final Item VOIDLITE_CRYSTAL = register("voidlite_crystal", VoidliteCrystalItem::new);
+	public static final Item VOIDLITE_INGOT = register("voidlite_ingot", VoidliteIngotItem::new);
+	public static final Item VOIDLITE_ORE = block(SukastudiodndModBlocks.VOIDLITE_ORE);
 
 	/**
 	* Forces the initialization of this class, which performs the actual item registration.
