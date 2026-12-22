@@ -12,7 +12,6 @@
     "name": "Frost Essence",
     "rarity": "EPIC",
     "creativeTabs": [
-      "MATERIALS",
       "CUSTOM:OngletMod"
     ],
     "stackSize": 64,

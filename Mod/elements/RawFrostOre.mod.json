@@ -12,7 +12,6 @@
     "name": "Raw Frost Ore",
     "rarity": "EPIC",
     "creativeTabs": [
-      "MATERIALS",
       "CUSTOM:OngletMod"
     ],
     "stackSize": 64,

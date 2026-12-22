@@ -12,7 +12,6 @@
     "name": "Voidlite Crystal",
     "rarity": "RARE",
     "creativeTabs": [
-      "MATERIALS",
       "CUSTOM:OngletMod"
     ],
     "stackSize": 64,

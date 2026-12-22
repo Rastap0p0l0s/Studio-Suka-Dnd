@@ -12,7 +12,6 @@
     "name": "Frost Ingot",
     "rarity": "RARE",
     "creativeTabs": [
-      "MATERIALS",
       "CUSTOM:OngletMod"
     ],
     "stackSize": 64,

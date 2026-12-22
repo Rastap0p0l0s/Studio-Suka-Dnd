@@ -23,7 +23,7 @@
     "leavesParticleChance": 0.0,
     "tintType": "No tint",
     "isItemTinted": false,
-    "hasTransparency": false,
+    "hasTransparency": true,
     "connectedSides": false,
     "transparencyType": "SOLID",
     "disableOffset": false,
@@ -52,7 +52,6 @@
     "rarity": "COMMON",
     "immuneToFire": false,
     "creativeTabs": [
-      "DECORATIONS",
       "CUSTOM:OngletMod"
     ],
     "destroyTool": "pickaxe",

@@ -12,7 +12,6 @@
     "name": "Void Essence",
     "rarity": "EPIC",
     "creativeTabs": [
-      "MATERIALS",
       "CUSTOM:OngletMod"
     ],
     "stackSize": 64,

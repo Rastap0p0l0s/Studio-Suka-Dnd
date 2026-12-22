@@ -21,5 +21,6 @@
   "block.sukastudiodnd.frost_ore_block": "Frost Ore Block",
   "item.sukastudiodnd.void_essence": "Void Essence",
   "item.sukastudiodnd.draconium": "Draconium",
-  "item.sukastudiodnd.raw_draconium": "Raw Draconium"
+  "item.sukastudiodnd.raw_draconium": "Raw Draconium",
+  "block.sukastudiodnd.flamesteel_ore.description_0": "Can be found in the lower levels of Hell, where magma accumulates."
 }

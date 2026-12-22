@@ -41,7 +41,9 @@
     "customProperties": [],
     "name": "Flamesteel Ore",
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "Can be found in the lower levels of Hell, where magma accumulates."
+      ]
     },
     "hardness": 15.0,
     "resistance": 20.0,
@@ -52,7 +54,6 @@
     "rarity": "COMMON",
     "immuneToFire": true,
     "creativeTabs": [
-      "DECORATIONS",
       "CUSTOM:OngletMod"
     ],
     "destroyTool": "pickaxe",

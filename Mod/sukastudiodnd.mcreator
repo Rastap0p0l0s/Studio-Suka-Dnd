@@ -10,7 +10,6 @@
           "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/deeplsate_draconium_ore.json",
           "src/main/resources/assets/sukastudiodnd/blockstates/deeplsate_draconium_ore.json",
           "src/main/resources/assets/sukastudiodnd/models/item/deeplsate_draconium_ore.json",
-          "src/main/resources/data/sukastudiodnd/loot_table/blocks/deeplsate_draconium_ore.json",
           "src/main/java/net/mcreator/sukastudiodnd/block/DeeplsateDraconiumOreBlock.java",
           "src/main/resources/assets/sukastudiodnd/models/block/deeplsate_draconium_ore.json",
           "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/deeplsate_draconium_ore.json"
@@ -220,7 +219,6 @@
           "src/main/resources/assets/sukastudiodnd/models/block/deepslate_divine_gold_ore.json",
           "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/deepslate_divine_gold_ore.json",
           "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/deepslate_divine_gold_ore.json",
-          "src/main/resources/data/sukastudiodnd/loot_table/blocks/deepslate_divine_gold_ore.json",
           "src/main/resources/assets/sukastudiodnd/models/item/deepslate_divine_gold_ore.json",
           "src/main/resources/assets/sukastudiodnd/blockstates/deepslate_divine_gold_ore.json",
           "src/main/java/net/mcreator/sukastudiodnd/block/DeepslateDivineGoldOreBlock.java"
@@ -355,18 +353,6 @@
       }
     },
     {
-      "name": "DeepslateDivineGoldOreLootTable",
-      "type": "loottable",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "deepslate_divine_gold_ore_loot_table",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/sukastudiodnd/loot_table/blocks/deepslate_divine_gold_ore.json"
-        ]
-      }
-    },
-    {
       "name": "FlamesteelOreLootTable",
       "type": "loottable",
       "compiles": true,
@@ -483,14 +469,26 @@
       }
     },
     {
-      "name": "DraconiumLootTable",
+      "name": "DraconiumOreLootTable",
       "type": "loottable",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "draconium_loot_table",
+      "registry_name": "draconium_ore_loot_table",
       "metadata": {
         "files": [
           "src/main/resources/data/sukastudiodnd/loot_table/blocks/deeplsate_draconium_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "DeepslateDivineGoldOreLootTable",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deepslate_divine_gold_ore_loot_table",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/sukastudiodnd/loot_table/blocks/deepslate_divine_gold_ore.json"
         ]
       }
     }
@@ -499,29 +497,29 @@
   "sound_elements": [],
   "tag_elements": {
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~DivineGoldOre@CUSTOM:DivineGoldOre",
+      "~DeepslateDivineGoldOre@CUSTOM:DeepslateDivineGoldOre",
+      "~FlamesteelOre@CUSTOM:FlamesteelOre",
       "~GhostIronOre@CUSTOM:GhostIronOre",
       "~DeepslateGhostIronOre@CUSTOM:DeepslateGhostIronOre",
-      "~FlamesteelOre@CUSTOM:FlamesteelOre",
-      "~DeepslateDivineGoldOre@CUSTOM:DeepslateDivineGoldOre",
       "~VoidliteOre@CUSTOM:VoidliteOre",
       "~FrostOre@CUSTOM:FrostOre",
-      "~DivineGoldOre@CUSTOM:DivineGoldOre",
       "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre",
       "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre",
       "~FrostOreBlock@CUSTOM:FrostOreBlock"
     ],
     "BLOCKS:minecraft:needs_diamond_tool": [
+      "~FlamesteelOre@CUSTOM:FlamesteelOre",
       "~GhostIronOre@CUSTOM:GhostIronOre",
       "~DeepslateGhostIronOre@CUSTOM:DeepslateGhostIronOre",
-      "~FlamesteelOre@CUSTOM:FlamesteelOre",
       "~VoidliteOre@CUSTOM:VoidliteOre",
       "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre",
       "~FrostOreBlock@CUSTOM:FrostOreBlock"
     ],
     "BLOCKS:minecraft:needs_iron_tool": [
+      "~DivineGoldOre@CUSTOM:DivineGoldOre",
       "~DeepslateDivineGoldOre@CUSTOM:DeepslateDivineGoldOre",
       "~FrostOre@CUSTOM:FrostOre",
-      "~DivineGoldOre@CUSTOM:DivineGoldOre",
       "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre"
     ]
   },
@@ -550,7 +548,8 @@
       "block.sukastudiodnd.frost_ore_block": "Frost Ore Block",
       "item.sukastudiodnd.void_essence": "Void Essence",
       "item.sukastudiodnd.draconium": "Draconium",
-      "item.sukastudiodnd.raw_draconium": "Raw Draconium"
+      "item.sukastudiodnd.raw_draconium": "Raw Draconium",
+      "block.sukastudiodnd.flamesteel_ore.description_0": "Can be found in the lower levels of Hell, where magma accumulates."
     }
   },
   "metadata": {

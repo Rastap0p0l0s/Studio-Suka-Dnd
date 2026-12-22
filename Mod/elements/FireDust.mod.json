@@ -12,7 +12,6 @@
     "name": "Fire Dust",
     "rarity": "COMMON",
     "creativeTabs": [
-      "MATERIALS",
       "CUSTOM:OngletMod"
     ],
     "stackSize": 64,
