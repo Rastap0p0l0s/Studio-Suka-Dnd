@@ -16,7 +16,7 @@ import net.mcreator.sukastudiodnd.SukastudiodndMod;
 import java.util.function.Supplier;
 
 public class SukastudiodndModItems {
-	public static final Item DEEPLSATE_DRACONIUM_ORE = block(SukastudiodndModBlocks.DEEPLSATE_DRACONIUM_ORE);
+	public static final Item DEEPSLATE_DRACONIUM_ORE = block(SukastudiodndModBlocks.DEEPSLATE_DRACONIUM_ORE);
 	public static final Item DEEPSLATE_FROST_ORE = block(SukastudiodndModBlocks.DEEPSLATE_FROST_ORE);
 	public static final Item DIVINE_GOLD_ORE = block(SukastudiodndModBlocks.DIVINE_GOLD_ORE);
 	public static final Item FROST_ESSENCE = register("frost_essence", FrostEssenceItem::new);
@@ -26,7 +26,6 @@ public class SukastudiodndModItems {
 	public static final Item VOIDLITE_CRYSTAL = register("voidlite_crystal", VoidliteCrystalItem::new);
 	public static final Item VOIDLITE_INGOT = register("voidlite_ingot", VoidliteIngotItem::new);
 	public static final Item VOIDLITE_ORE = block(SukastudiodndModBlocks.VOIDLITE_ORE);
-	public static final Item DEEPSLATE_DIVINE_GOLD_ORE = block(SukastudiodndModBlocks.DEEPSLATE_DIVINE_GOLD_ORE);
 	public static final Item FLAMESTEEL_ORE = block(SukastudiodndModBlocks.FLAMESTEEL_ORE, new Item.Properties().fireResistant());
 	public static final Item DIVINE_GOLD_INGOT = register("divine_gold_ingot", DivineGoldIngotItem::new);
 	public static final Item RAW_DIVINE_GOLD_ORE = register("raw_divine_gold_ore", RawDivineGoldOreItem::new);
@@ -38,6 +37,7 @@ public class SukastudiodndModItems {
 	public static final Item VOID_ESSENCE = register("void_essence", VoidEssenceItem::new);
 	public static final Item DRACONIUM = register("draconium", DraconiumItem::new);
 	public static final Item RAW_DRACONIUM = register("raw_draconium", RawDraconiumItem::new);
+	public static final Item DEEPSLATE_DIVINE_GOLD_ORE = block(SukastudiodndModBlocks.DEEPSLATE_DIVINE_GOLD_ORE);
 
 	/**
 	* Forces the initialization of this class, which performs the actual item registration.

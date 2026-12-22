@@ -19,7 +19,7 @@ import java.util.function.Predicate;
 
 public class SukastudiodndModFeatures {
 	public static void load() {
-		BiomeModifications.addFeature(BiomeSelectors.all(), GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "deeplsate_draconium_ore")));
+		BiomeModifications.addFeature(BiomeSelectors.all(), GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "deepslate_draconium_ore")));
 		BiomeModifications.addFeature(BiomeSelectors.all(), GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "deepslate_frost_ore")));
 		BiomeModifications.addFeature(BiomeSelectors.all(), GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "divine_gold_ore")));
 		BiomeModifications.addFeature(BiomeSelectors.all(), GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "frost_ore")));
@@ -28,7 +28,6 @@ public class SukastudiodndModFeatures {
 				return true;
 			return false;
 		}, GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "voidlite_ore")));
-		BiomeModifications.addFeature(BiomeSelectors.all(), GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "deepslate_divine_gold_ore")));
 		BiomeModifications.addFeature(context -> {
 			if (context.hasTag(TagKey.create(Registries.BIOME, ResourceLocation.parse("minecraft:is_nether"))))
 				return true;
@@ -36,6 +35,7 @@ public class SukastudiodndModFeatures {
 		}, GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "flamesteel_ore")));
 		BiomeModifications.addFeature(BiomeSelectors.all(), GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "deepslate_ghost_iron_ore")));
 		BiomeModifications.addFeature(BiomeSelectors.all(), GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "ghost_iron_ore")));
+		BiomeModifications.addFeature(BiomeSelectors.all(), GenerationStep.Decoration.UNDERGROUND_ORES, ResourceKey.create(Registries.PLACED_FEATURE, ResourceLocation.fromNamespaceAndPath(SukastudiodndMod.MODID, "deepslate_divine_gold_ore")));
 	}
 
 	private static void register(String registryname, Feature feature, Predicate<BiomeSelectionContext> biomes, GenerationStep.Decoration stage) {

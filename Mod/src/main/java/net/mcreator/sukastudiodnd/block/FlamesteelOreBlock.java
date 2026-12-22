@@ -2,17 +2,22 @@ package net.mcreator.sukastudiodnd.block;
 
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.Explosion;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.network.chat.Component;
 import net.minecraft.core.BlockPos;
 
 import net.mcreator.sukastudiodnd.procedures.FlamesteelOreEntityWalksOnTheBlockProcedure;
+import net.mcreator.sukastudiodnd.procedures.FlamesteelOreBlockDestroyedByPlayerProcedure;
+import net.mcreator.sukastudiodnd.procedures.FlamesteelOreBlockDestroyedByExplosionProcedure;
 
 import net.fabricmc.api.Environment;
 import net.fabricmc.api.EnvType;
@@ -29,6 +34,18 @@ public class FlamesteelOreBlock extends Block {
 	public void appendHoverText(ItemStack itemstack, Item.TooltipContext context, List<Component> list, TooltipFlag flag) {
 		super.appendHoverText(itemstack, context, list, flag);
 		list.add(Component.translatable("block.sukastudiodnd.flamesteel_ore.description_0"));
+	}
+
+	@Override
+	public void playerDestroy(Level world, Player entity, BlockPos pos, BlockState blockstate, BlockEntity blockEntity, ItemStack itemstack) {
+		super.playerDestroy(world, entity, pos, blockstate, blockEntity, itemstack);
+		FlamesteelOreBlockDestroyedByPlayerProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ(), entity);
+	}
+
+	@Override
+	public void wasExploded(Level world, BlockPos pos, Explosion e) {
+		super.wasExploded(world, pos, e);
+		FlamesteelOreBlockDestroyedByExplosionProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());
 	}
 
 	@Override

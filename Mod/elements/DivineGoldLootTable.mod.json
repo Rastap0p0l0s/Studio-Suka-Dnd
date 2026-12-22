@@ -47,7 +47,7 @@
         ]
       }
     ],
-    "lootTableToModify": "",
+    "lootTableToModify": "blocks/divine_gold_ore",
     "name": "blocks/divine_gold_ore",
     "namespace": "mod"
   }

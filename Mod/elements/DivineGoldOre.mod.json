@@ -55,11 +55,11 @@
       "CUSTOM:OngletMod"
     ],
     "destroyTool": "pickaxe",
-    "customDrop": "",
+    "customDrop": "CUSTOM:RawDivineGoldOre",
     "dropAmount": 1,
     "xpAmountMin": 0,
     "xpAmountMax": 0,
-    "useLootTableForDrops": false,
+    "useLootTableForDrops": true,
     "requiresCorrectTool": true,
     "enchantPowerBonus": 0.0,
     "plantsGrowOn": false,

@@ -57,11 +57,11 @@
       "CUSTOM:OngletMod"
     ],
     "destroyTool": "pickaxe",
-    "customDrop": "",
+    "customDrop": "Blocks.AIR",
     "dropAmount": 1,
     "xpAmountMin": 0,
     "xpAmountMax": 0,
-    "useLootTableForDrops": false,
+    "useLootTableForDrops": true,
     "requiresCorrectTool": true,
     "enchantPowerBonus": 0.0,
     "plantsGrowOn": false,
@@ -125,6 +125,8 @@
     "isFluidTank": false,
     "fluidCapacity": 8000,
     "fluidRestrictions": [],
+    "onDestroyedByPlayer": "FlamesteelOreBlockDestroyedByPlayer",
+    "onDestroyedByExplosion": "FlamesteelOreBlockDestroyedByExplosion",
     "onEntityWalksOn": "FlamesteelOreEntityWalksOnTheBlock",
     "generateFeature": true,
     "restrictionBiomes": [

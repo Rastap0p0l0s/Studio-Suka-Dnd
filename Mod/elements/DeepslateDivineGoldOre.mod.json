@@ -23,7 +23,7 @@
     "leavesParticleChance": 0.0,
     "tintType": "No tint",
     "isItemTinted": false,
-    "hasTransparency": true,
+    "hasTransparency": false,
     "connectedSides": false,
     "transparencyType": "SOLID",
     "disableOffset": false,
@@ -55,7 +55,7 @@
       "CUSTOM:OngletMod"
     ],
     "destroyTool": "pickaxe",
-    "customDrop": "",
+    "customDrop": "CUSTOM:RawDivineGoldOre",
     "dropAmount": 1,
     "xpAmountMin": 0,
     "xpAmountMax": 0,
@@ -126,7 +126,7 @@
     "generateFeature": true,
     "restrictionBiomes": [],
     "blocksToReplace": [
-      "TAG:minecraft:deepslate_ore_replaceables"
+      "TAG:stone_ore_replaceables"
     ],
     "generationShape": "TRIANGLE",
     "frequencyPerChunks": 2,

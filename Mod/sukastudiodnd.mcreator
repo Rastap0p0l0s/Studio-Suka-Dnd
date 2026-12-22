@@ -5,14 +5,16 @@
       "type": "block",
       "compiles": true,
       "locked_code": false,
+      "registry_name": "deepslate_draconium_ore",
       "metadata": {
         "files": [
-          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/deeplsate_draconium_ore.json",
-          "src/main/resources/assets/sukastudiodnd/blockstates/deeplsate_draconium_ore.json",
-          "src/main/resources/assets/sukastudiodnd/models/item/deeplsate_draconium_ore.json",
+          "src/main/resources/data/sukastudiodnd/loot_table/blocks/deepslate_draconium_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/deepslate_draconium_ore.json",
           "src/main/java/net/mcreator/sukastudiodnd/block/DeeplsateDraconiumOreBlock.java",
-          "src/main/resources/assets/sukastudiodnd/models/block/deeplsate_draconium_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/deeplsate_draconium_ore.json"
+          "src/main/resources/assets/sukastudiodnd/blockstates/deepslate_draconium_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/block/deepslate_draconium_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/deepslate_draconium_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/item/deepslate_draconium_ore.json"
         ]
       }
     },
@@ -24,11 +26,11 @@
       "metadata": {
         "files": [
           "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/deepslate_frost_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/block/deepslate_frost_ore.json",
           "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/deepslate_frost_ore.json",
-          "src/main/java/net/mcreator/sukastudiodnd/block/DeepslateFrostOreBlock.java",
           "src/main/resources/assets/sukastudiodnd/blockstates/deepslate_frost_ore.json",
           "src/main/resources/assets/sukastudiodnd/models/item/deepslate_frost_ore.json",
-          "src/main/resources/assets/sukastudiodnd/models/block/deepslate_frost_ore.json"
+          "src/main/java/net/mcreator/sukastudiodnd/block/DeepslateFrostOreBlock.java"
         ]
       }
     },
@@ -50,13 +52,12 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/resources/assets/sukastudiodnd/models/block/divine_gold_ore.json",
-          "src/main/resources/data/sukastudiodnd/loot_table/blocks/divine_gold_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/divine_gold_ore.json",
           "src/main/resources/assets/sukastudiodnd/blockstates/divine_gold_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/divine_gold_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/block/divine_gold_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/block/DivineGoldOreBlock.java",
           "src/main/resources/assets/sukastudiodnd/models/item/divine_gold_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/divine_gold_ore.json",
-          "src/main/java/net/mcreator/sukastudiodnd/block/DivineGoldOreBlock.java"
+          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/divine_gold_ore.json"
         ]
       }
     },
@@ -91,12 +92,12 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/resources/assets/sukastudiodnd/models/block/frost_ore.json",
-          "src/main/java/net/mcreator/sukastudiodnd/block/FrostOreBlock.java",
           "src/main/resources/assets/sukastudiodnd/blockstates/frost_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/frost_ore.json",
           "src/main/resources/assets/sukastudiodnd/models/item/frost_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/frost_ore.json"
+          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/frost_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/block/FrostOreBlock.java",
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/frost_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/block/frost_ore.json"
         ]
       }
     },
@@ -118,8 +119,8 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/resources/data/sukastudiodnd/advancement/recipes/frost_ore_smelt.json",
-          "src/main/resources/data/sukastudiodnd/recipe/frost_ore_smelt.json"
+          "src/main/resources/data/sukastudiodnd/recipe/frost_ore_smelt.json",
+          "src/main/resources/data/sukastudiodnd/advancement/recipes/frost_ore_smelt.json"
         ]
       }
     },
@@ -130,8 +131,8 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/resources/assets/sukastudiodnd/models/item/raw_frost_ore.json",
-          "src/main/java/net/mcreator/sukastudiodnd/item/RawFrostOreItem.java"
+          "src/main/java/net/mcreator/sukastudiodnd/item/RawFrostOreItem.java",
+          "src/main/resources/assets/sukastudiodnd/models/item/raw_frost_ore.json"
         ]
       }
     },
@@ -142,8 +143,8 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/sukastudiodnd/item/VoidliteCrystalItem.java",
-          "src/main/resources/assets/sukastudiodnd/models/item/voidlite_crystal.json"
+          "src/main/resources/assets/sukastudiodnd/models/item/voidlite_crystal.json",
+          "src/main/java/net/mcreator/sukastudiodnd/item/VoidliteCrystalItem.java"
         ]
       }
     },
@@ -166,8 +167,8 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/resources/assets/sukastudiodnd/models/item/voidlite_ingot.json",
-          "src/main/java/net/mcreator/sukastudiodnd/item/VoidliteIngotItem.java"
+          "src/main/java/net/mcreator/sukastudiodnd/item/VoidliteIngotItem.java",
+          "src/main/resources/assets/sukastudiodnd/models/item/voidlite_ingot.json"
         ]
       }
     },
@@ -178,12 +179,12 @@
       "locked_code": false,
       "metadata": {
         "files": [
-          "src/main/resources/assets/sukastudiodnd/models/block/voidlite_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/voidlite_ore.json",
-          "src/main/resources/assets/sukastudiodnd/blockstates/voidlite_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/voidlite_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/block/VoidliteOreBlock.java",
           "src/main/resources/assets/sukastudiodnd/models/item/voidlite_ore.json",
-          "src/main/java/net/mcreator/sukastudiodnd/block/VoidliteOreBlock.java"
+          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/voidlite_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/voidlite_ore.json",
+          "src/main/resources/assets/sukastudiodnd/blockstates/voidlite_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/block/voidlite_ore.json"
         ]
       }
     },
@@ -209,23 +210,6 @@
       }
     },
     {
-      "name": "DeepslateDivineGoldOre",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "deepslate_divine_gold_ore",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/sukastudiodnd/models/block/deepslate_divine_gold_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/deepslate_divine_gold_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/deepslate_divine_gold_ore.json",
-          "src/main/resources/assets/sukastudiodnd/models/item/deepslate_divine_gold_ore.json",
-          "src/main/resources/assets/sukastudiodnd/blockstates/deepslate_divine_gold_ore.json",
-          "src/main/java/net/mcreator/sukastudiodnd/block/DeepslateDivineGoldOreBlock.java"
-        ]
-      }
-    },
-    {
       "name": "FlamesteelOre",
       "type": "block",
       "compiles": true,
@@ -233,13 +217,12 @@
       "registry_name": "flamesteel_ore",
       "metadata": {
         "files": [
-          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/flamesteel_ore.json",
-          "src/main/resources/data/sukastudiodnd/loot_table/blocks/flamesteel_ore.json",
           "src/main/resources/assets/sukastudiodnd/blockstates/flamesteel_ore.json",
           "src/main/resources/assets/sukastudiodnd/models/block/flamesteel_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/item/flamesteel_ore.json",
           "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/flamesteel_ore.json",
           "src/main/java/net/mcreator/sukastudiodnd/block/FlamesteelOreBlock.java",
-          "src/main/resources/assets/sukastudiodnd/models/item/flamesteel_ore.json"
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/flamesteel_ore.json"
         ]
       }
     },
@@ -251,8 +234,8 @@
       "registry_name": "divine_gold_ingot",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/sukastudiodnd/item/DivineGoldIngotItem.java",
-          "src/main/resources/assets/sukastudiodnd/models/item/divine_gold_ingot.json"
+          "src/main/resources/assets/sukastudiodnd/models/item/divine_gold_ingot.json",
+          "src/main/java/net/mcreator/sukastudiodnd/item/DivineGoldIngotItem.java"
         ]
       }
     },
@@ -264,8 +247,8 @@
       "registry_name": "raw_divine_gold_ore",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/sukastudiodnd/item/RawDivineGoldOreItem.java",
-          "src/main/resources/assets/sukastudiodnd/models/item/raw_divine_gold_ore.json"
+          "src/main/resources/assets/sukastudiodnd/models/item/raw_divine_gold_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/item/RawDivineGoldOreItem.java"
         ]
       }
     },
@@ -277,8 +260,8 @@
       "registry_name": "fire_dust",
       "metadata": {
         "files": [
-          "src/main/resources/assets/sukastudiodnd/models/item/fire_dust.json",
-          "src/main/java/net/mcreator/sukastudiodnd/item/FireDustItem.java"
+          "src/main/java/net/mcreator/sukastudiodnd/item/FireDustItem.java",
+          "src/main/resources/assets/sukastudiodnd/models/item/fire_dust.json"
         ]
       }
     },
@@ -290,8 +273,8 @@
       "registry_name": "essence_of_fire",
       "metadata": {
         "files": [
-          "src/main/resources/assets/sukastudiodnd/models/item/essence_of_fire.json",
-          "src/main/java/net/mcreator/sukastudiodnd/item/EssenceOfFireItem.java"
+          "src/main/java/net/mcreator/sukastudiodnd/item/EssenceOfFireItem.java",
+          "src/main/resources/assets/sukastudiodnd/models/item/essence_of_fire.json"
         ]
       }
     },
@@ -303,8 +286,8 @@
       "registry_name": "divine_gold_smelt",
       "metadata": {
         "files": [
-          "src/main/resources/data/sukastudiodnd/advancement/recipes/divine_gold_smelt.json",
-          "src/main/resources/data/sukastudiodnd/recipe/divine_gold_smelt.json"
+          "src/main/resources/data/sukastudiodnd/recipe/divine_gold_smelt.json",
+          "src/main/resources/data/sukastudiodnd/advancement/recipes/divine_gold_smelt.json"
         ]
       }
     },
@@ -372,13 +355,13 @@
       "registry_name": "deepslate_ghost_iron_ore",
       "metadata": {
         "files": [
-          "src/main/resources/data/sukastudiodnd/loot_table/blocks/deepslate_ghost_iron_ore.json",
-          "src/main/java/net/mcreator/sukastudiodnd/block/DeepslateGhostIronOreBlock.java",
-          "src/main/resources/assets/sukastudiodnd/models/item/deepslate_ghost_iron_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/deepslate_ghost_iron_ore.json",
-          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/deepslate_ghost_iron_ore.json",
           "src/main/resources/assets/sukastudiodnd/blockstates/deepslate_ghost_iron_ore.json",
-          "src/main/resources/assets/sukastudiodnd/models/block/deepslate_ghost_iron_ore.json"
+          "src/main/resources/data/sukastudiodnd/loot_table/blocks/deepslate_ghost_iron_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/deepslate_ghost_iron_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/item/deepslate_ghost_iron_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/deepslate_ghost_iron_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/block/deepslate_ghost_iron_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/block/DeepslateGhostIronOreBlock.java"
         ]
       }
     },
@@ -390,13 +373,13 @@
       "registry_name": "ghost_iron_ore",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/sukastudiodnd/block/GhostIronOreBlock.java",
-          "src/main/resources/assets/sukastudiodnd/models/item/ghost_iron_ore.json",
-          "src/main/resources/assets/sukastudiodnd/models/block/ghost_iron_ore.json",
           "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/ghost_iron_ore.json",
-          "src/main/resources/data/sukastudiodnd/loot_table/blocks/ghost_iron_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/block/ghost_iron_ore.json",
           "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/ghost_iron_ore.json",
-          "src/main/resources/assets/sukastudiodnd/blockstates/ghost_iron_ore.json"
+          "src/main/resources/assets/sukastudiodnd/blockstates/ghost_iron_ore.json",
+          "src/main/java/net/mcreator/sukastudiodnd/block/GhostIronOreBlock.java",
+          "src/main/resources/data/sukastudiodnd/loot_table/blocks/ghost_iron_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/item/ghost_iron_ore.json"
         ]
       }
     },
@@ -408,11 +391,11 @@
       "registry_name": "frost_ore_block",
       "metadata": {
         "files": [
-          "src/main/resources/assets/sukastudiodnd/blockstates/frost_ore_block.json",
-          "src/main/resources/assets/sukastudiodnd/models/item/frost_ore_block.json",
           "src/main/resources/assets/sukastudiodnd/models/block/frost_ore_block.json",
-          "src/main/resources/data/sukastudiodnd/loot_table/blocks/frost_ore_block.json",
-          "src/main/java/net/mcreator/sukastudiodnd/block/FrostOreBlockBlock.java"
+          "src/main/java/net/mcreator/sukastudiodnd/block/FrostOreBlockBlock.java",
+          "src/main/resources/assets/sukastudiodnd/models/item/frost_ore_block.json",
+          "src/main/resources/assets/sukastudiodnd/blockstates/frost_ore_block.json",
+          "src/main/resources/data/sukastudiodnd/loot_table/blocks/frost_ore_block.json"
         ]
       }
     },
@@ -437,8 +420,8 @@
       "registry_name": "draconium",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/sukastudiodnd/item/DraconiumItem.java",
-          "src/main/resources/assets/sukastudiodnd/models/item/draconium.json"
+          "src/main/resources/assets/sukastudiodnd/models/item/draconium.json",
+          "src/main/java/net/mcreator/sukastudiodnd/item/DraconiumItem.java"
         ]
       }
     },
@@ -450,8 +433,8 @@
       "registry_name": "raw_draconium",
       "metadata": {
         "files": [
-          "src/main/resources/assets/sukastudiodnd/models/item/raw_draconium.json",
-          "src/main/java/net/mcreator/sukastudiodnd/item/RawDraconiumItem.java"
+          "src/main/java/net/mcreator/sukastudiodnd/item/RawDraconiumItem.java",
+          "src/main/resources/assets/sukastudiodnd/models/item/raw_draconium.json"
         ]
       }
     },
@@ -469,26 +452,95 @@
       }
     },
     {
-      "name": "DraconiumOreLootTable",
-      "type": "loottable",
+      "name": "DeepslateDivineGoldOre",
+      "type": "block",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "draconium_ore_loot_table",
+      "registry_name": "deepslate_divine_gold_ore",
       "metadata": {
         "files": [
-          "src/main/resources/data/sukastudiodnd/loot_table/blocks/deeplsate_draconium_ore.json"
+          "src/main/java/net/mcreator/sukastudiodnd/block/DeepslateDivineGoldOreBlock.java",
+          "src/main/resources/data/sukastudiodnd/worldgen/placed_feature/deepslate_divine_gold_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/block/deepslate_divine_gold_ore.json",
+          "src/main/resources/data/sukastudiodnd/worldgen/configured_feature/deepslate_divine_gold_ore.json",
+          "src/main/resources/assets/sukastudiodnd/models/item/deepslate_divine_gold_ore.json",
+          "src/main/resources/assets/sukastudiodnd/blockstates/deepslate_divine_gold_ore.json"
         ]
       }
     },
     {
-      "name": "DeepslateDivineGoldOreLootTable",
+      "name": "DivineGoldOreLootTable",
       "type": "loottable",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "deepslate_divine_gold_ore_loot_table",
+      "registry_name": "divine_gold_ore_loot_table",
       "metadata": {
         "files": [
           "src/main/resources/data/sukastudiodnd/loot_table/blocks/deepslate_divine_gold_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "FlamesteelOreBlockDestroyedByPlayer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flamesteel_ore_block_destroyed_by_player",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/sukastudiodnd/procedures/FlamesteelOreBlockDestroyedByPlayerProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "FlamesteelOreBlockDestroyedByExplosion",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flamesteel_ore_block_destroyed_by_explosion",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/sukastudiodnd/procedures/FlamesteelOreBlockDestroyedByExplosionProcedure.java"
         ]
       }
     }
@@ -497,28 +549,28 @@
   "sound_elements": [],
   "tag_elements": {
     "BLOCKS:minecraft:mineable/pickaxe": [
-      "~DivineGoldOre@CUSTOM:DivineGoldOre",
-      "~DeepslateDivineGoldOre@CUSTOM:DeepslateDivineGoldOre",
       "~FlamesteelOre@CUSTOM:FlamesteelOre",
+      "~DeepslateDivineGoldOre@CUSTOM:DeepslateDivineGoldOre",
+      "~DivineGoldOre@CUSTOM:DivineGoldOre",
+      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre",
+      "~FrostOreBlock@CUSTOM:FrostOreBlock",
       "~GhostIronOre@CUSTOM:GhostIronOre",
       "~DeepslateGhostIronOre@CUSTOM:DeepslateGhostIronOre",
       "~VoidliteOre@CUSTOM:VoidliteOre",
       "~FrostOre@CUSTOM:FrostOre",
-      "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre",
-      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre",
-      "~FrostOreBlock@CUSTOM:FrostOreBlock"
+      "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre"
     ],
     "BLOCKS:minecraft:needs_diamond_tool": [
       "~FlamesteelOre@CUSTOM:FlamesteelOre",
+      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre",
+      "~FrostOreBlock@CUSTOM:FrostOreBlock",
       "~GhostIronOre@CUSTOM:GhostIronOre",
       "~DeepslateGhostIronOre@CUSTOM:DeepslateGhostIronOre",
-      "~VoidliteOre@CUSTOM:VoidliteOre",
-      "~DeeplsateDraconiumOre@CUSTOM:DeeplsateDraconiumOre",
-      "~FrostOreBlock@CUSTOM:FrostOreBlock"
+      "~VoidliteOre@CUSTOM:VoidliteOre"
     ],
     "BLOCKS:minecraft:needs_iron_tool": [
-      "~DivineGoldOre@CUSTOM:DivineGoldOre",
       "~DeepslateDivineGoldOre@CUSTOM:DeepslateDivineGoldOre",
+      "~DivineGoldOre@CUSTOM:DivineGoldOre",
       "~FrostOre@CUSTOM:FrostOre",
       "~DeepslateFrostOre@CUSTOM:DeepslateFrostOre"
     ]
@@ -526,7 +578,6 @@
   "tab_element_order": {},
   "language_map": {
     "en_us": {
-      "block.sukastudiodnd.deeplsate_draconium_ore": "Deepslate Draconium Ore",
       "block.sukastudiodnd.deepslate_frost_ore": "Deepslate Frost Ore",
       "block.sukastudiodnd.divine_gold_ore": "Divine Gold Ore",
       "item.sukastudiodnd.frost_essence": "Frost Essence",
@@ -537,7 +588,6 @@
       "item.sukastudiodnd.voidlite_ingot": "Voidlite Ingot",
       "block.sukastudiodnd.voidlite_ore": "Voidlite Ore",
       "item_group.sukastudiodnd.onglet_mod": "SSDnD",
-      "block.sukastudiodnd.deepslate_divine_gold_ore": "Deepslate Divine Gold Ore",
       "block.sukastudiodnd.flamesteel_ore": "Flamesteel Ore",
       "item.sukastudiodnd.divine_gold_ingot": "Divine Gold Ingot",
       "item.sukastudiodnd.raw_divine_gold_ore": "Raw Divine Gold Ore",
@@ -549,7 +599,9 @@
       "item.sukastudiodnd.void_essence": "Void Essence",
       "item.sukastudiodnd.draconium": "Draconium",
       "item.sukastudiodnd.raw_draconium": "Raw Draconium",
-      "block.sukastudiodnd.flamesteel_ore.description_0": "Can be found in the lower levels of Hell, where magma accumulates."
+      "block.sukastudiodnd.flamesteel_ore.description_0": "Can be found in the lower levels of Hell, where magma accumulates.",
+      "block.sukastudiodnd.deepslate_draconium_ore": "Deepslate Draconium Ore",
+      "block.sukastudiodnd.deepslate_divine_gold_ore": "Deepslate Divine Gold Ore"
     }
   },
   "metadata": {
@@ -557,46 +609,46 @@
       "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModItemExtensions.java",
       "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModBlocks.java",
       "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModItems.java",
+      "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModDispenseBehaviors.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/FishingHookMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/EntityDimensionMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/item/CraftingRemainderSetter.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/ExplosionMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/ServerPlayerDimensionMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModEnchantmentPower.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/EntityThunderMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/SukastudiodndMod.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/MobMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/SaplingGrowthMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/ResultSlotMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/FarmBlockMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/ItemEntityMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/FurnaceResultSlotMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/ItemStackMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/LivingEntityMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/PlayerCriticalMixin.java",
+      "src/main/resources/sukastudiodnd.mixins.json",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/MinecraftUseItemMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/trigger/SukastudiodndModTriggers.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/EnchantmentMenuMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/TamableAnimalMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/HoeItemMixin.java",
       "src/main/resources/fabric.mod.json",
+      "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModTabs.java",
       "src/main/java/net/mcreator/sukastudiodnd/mixin/CommandManagerMixin.java",
       "src/main/java/net/mcreator/sukastudiodnd/mixin/MinecraftAttackMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/ServerPlayerDimensionMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/ExplosionMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/item/CraftingRemainderSetter.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/CropGrowthMixin.java",
-      "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/EnchantmentMenuMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModTabs.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/FarmBlockMixin.java",
-      "src/main/resources/sukastudiodnd.accesswidener",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/PlayerCriticalMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/PlayerEventsMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/ResultSlotMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/PlayerSleepMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/SaplingGrowthMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModDispenseBehaviors.java",
-      "src/main/java/net/mcreator/sukastudiodnd/SukastudiodndModClient.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/MinecraftUseItemMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModEnchantmentPower.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/ItemStackMixin.java",
       "src/main/java/net/mcreator/sukastudiodnd/mixin/ItemCraftingRemainderMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/ItemEntityMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/EntityDimensionMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModFeatures.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/FurnaceResultSlotMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/SukastudiodndMod.java",
-      "src/main/resources/sukastudiodnd.mixins.json",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/HoeItemMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/FishingHookMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/TamableAnimalMixin.java",
       "src/main/java/net/mcreator/sukastudiodnd/mixin/BlockItemMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/trigger/SukastudiodndModTriggers.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/MobMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/LivingEntityMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/EntityThunderMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/mixin/ExperienceOrbMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/PlayerEventsMixin.java",
       "src/main/java/net/mcreator/sukastudiodnd/mixin/PlayerAdvancementsMixin.java",
-      "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModArmorRenderers.java"
+      "src/main/resources/sukastudiodnd.accesswidener",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/ExperienceOrbMixin.java",
+      "src/main/java/net/mcreator/sukastudiodnd/SukastudiodndModClient.java",
+      "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModFeatures.java",
+      "src/main/java/net/mcreator/sukastudiodnd/init/SukastudiodndModArmorRenderers.java",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/PlayerSleepMixin.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/sukastudiodnd/mixin/CropGrowthMixin.java"
     ]
   },
   "foldersRoot": {

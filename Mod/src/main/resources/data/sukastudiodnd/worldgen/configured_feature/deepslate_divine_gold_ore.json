@@ -7,7 +7,7 @@
       {
         "target": {
           "predicate_type": "tag_match",
-          "tag": "minecraft:deepslate_ore_replaceables"
+          "tag": "stone_ore_replaceables"
         },
         "state": {
           "Name": "sukastudiodnd:deepslate_divine_gold_ore"

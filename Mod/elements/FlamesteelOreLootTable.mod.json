@@ -59,7 +59,7 @@
         ]
       }
     ],
-    "lootTableToModify": "",
+    "lootTableToModify": "blocks/flamesteel_ore",
     "name": "blocks/flamesteel_ore",
     "namespace": "mod"
   }

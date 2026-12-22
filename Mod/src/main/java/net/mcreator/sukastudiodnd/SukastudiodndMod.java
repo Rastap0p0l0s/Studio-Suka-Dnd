@@ -35,6 +35,8 @@ public class SukastudiodndMod implements ModInitializer {
 		SukastudiodndModItemExtensions.load();
 		tick();
 		new net.mcreator.sukastudiodnd.procedures.FlamesteelOreEntityWalksOnTheBlockProcedure();
+		new net.mcreator.sukastudiodnd.procedures.FlamesteelOreBlockDestroyedByPlayerProcedure();
+		new net.mcreator.sukastudiodnd.procedures.FlamesteelOreBlockDestroyedByExplosionProcedure();
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

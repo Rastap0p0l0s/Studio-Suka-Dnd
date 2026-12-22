@@ -22,7 +22,7 @@ public class SukastudiodndModTabs {
 	public static void load() {
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, TAB_ONGLET_MOD,
 				FabricItemGroup.builder().title(Component.translatable("item_group.sukastudiodnd.onglet_mod")).icon(() -> new ItemStack(SukastudiodndModItems.VOIDLITE_CRYSTAL)).displayItems((parameters, tabData) -> {
-					tabData.accept(SukastudiodndModBlocks.DEEPLSATE_DRACONIUM_ORE.asItem());
+					tabData.accept(SukastudiodndModBlocks.DEEPSLATE_DRACONIUM_ORE.asItem());
 					tabData.accept(SukastudiodndModBlocks.DEEPSLATE_FROST_ORE.asItem());
 					tabData.accept(SukastudiodndModBlocks.DIVINE_GOLD_ORE.asItem());
 					tabData.accept(SukastudiodndModItems.FROST_ESSENCE);
@@ -32,7 +32,6 @@ public class SukastudiodndModTabs {
 					tabData.accept(SukastudiodndModItems.VOIDLITE_CRYSTAL);
 					tabData.accept(SukastudiodndModItems.VOIDLITE_INGOT);
 					tabData.accept(SukastudiodndModBlocks.VOIDLITE_ORE.asItem());
-					tabData.accept(SukastudiodndModBlocks.DEEPSLATE_DIVINE_GOLD_ORE.asItem());
 					tabData.accept(SukastudiodndModBlocks.FLAMESTEEL_ORE.asItem());
 					tabData.accept(SukastudiodndModItems.DIVINE_GOLD_INGOT);
 					tabData.accept(SukastudiodndModItems.RAW_DIVINE_GOLD_ORE);
@@ -44,6 +43,7 @@ public class SukastudiodndModTabs {
 					tabData.accept(SukastudiodndModItems.VOID_ESSENCE);
 					tabData.accept(SukastudiodndModItems.DRACONIUM);
 					tabData.accept(SukastudiodndModItems.RAW_DRACONIUM);
+					tabData.accept(SukastudiodndModBlocks.DEEPSLATE_DIVINE_GOLD_ORE.asItem());
 				}).build());
 	}
 }

@@ -47,7 +47,7 @@
         ]
       }
     ],
-    "lootTableToModify": "",
+    "lootTableToModify": "blocks/deepslate_divine_gold_ore",
     "name": "blocks/deepslate_divine_gold_ore",
     "namespace": "mod"
   }
